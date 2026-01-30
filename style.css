@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', serif;
+}
+
+body {
+    background: #2F8C8E;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: #4E999B;
+    padding: 40px;
+    width: 60%;
+    border: 6px double #fff;
+    text-align: center;
+    color: white;
+}
+
+h1 {
+    margin-left: 50px;
+    font-size: 32px;
+    font-weight: bold;
+    text-decoration: underline;
+    margin-bottom: 30px;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 15px;
+    gap: 20px;
+}
+
+.row label {
+    font-size: 20px;
+    font-weight: 600;
+    width: 150px;
+    text-align: right;
+    color: white;
+}
+
+.row input {
+    width: 60%;
+    padding: 12px;
+    font-size: 18px;
+    border: none;
+}
+
+
+button {
+    margin-top: 25px;
+    width: 60%;
+    padding: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    background: white;
+    color: #4E999B;
+    border: none;
+    cursor: pointer;
+    margin-left: 170px;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+#result {
+    margin-top: 30px;
+
+    font-size: 28px;
+    font-weight: 700;
+    margin-left: 50px;
+}
+
+#countEndDay {
+    width: auto;
+    transform: scale(1.4);
+}
+
+
+#check{
+    margin-right: 130px;
+}
